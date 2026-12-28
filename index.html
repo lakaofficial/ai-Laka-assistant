@@ -56,6 +56,7 @@ button{cursor:pointer}
 }
 .brand{font-size:23px;font-weight:bold;color:var(--accent);padding:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .king-name{color:#f5c542;font-weight:800;font-size:15px;white-space:nowrap;text-shadow:0 0 8px rgba(245,197,66,.35)}
+.mahi-name{color:#8de7ff;font-weight:800;font-size:14px;white-space:nowrap;text-shadow:0 0 8px rgba(80,210,255,.25)}
 .navbtn,.newchat{
   width:100%;padding:13px;border:1px solid var(--border);
   border-radius:12px;background:var(--card);color:var(--text);
@@ -97,6 +98,7 @@ button{cursor:pointer}
 }
 .mobile-brand{display:none;font-weight:bold;color:var(--accent);align-items:center;gap:6px;flex-wrap:wrap}
 .mobile-brand .king-name{font-size:12px}
+.mobile-brand .mahi-name{font-size:11px}
 .view{display:none;flex:1;min-height:0}
 .view.active{display:flex;flex-direction:column}
 .chat-area{
@@ -226,7 +228,7 @@ if ("serviceWorker" in navigator) {
 <body>
 <div class="app">
   <aside class="sidebar">
-    <div class="brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span></div>
+    <div class="brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span> <span class="mahi-name">MAHI 12+</span></div>
     <button class="newchat" onclick="newChat()">＋ নতুন চ্যাট</button>
     <button class="navbtn active" id="chatNav" onclick="showView('chat')">💬 AI Chat</button>
     <button class="navbtn" id="studioNav" onclick="showView('studio')">🎨 AI Image Studio</button>
@@ -236,7 +238,7 @@ if ("serviceWorker" in navigator) {
 
   <main class="main">
     <header class="topbar">
-      <span class="mobile-brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span></span>
+      <span class="mobile-brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span> <span class="mahi-name">MAHI 12+</span></span>
       <span id="pageTitle">AI Assistant</span>
       <button onclick="toggleTheme()">☀️ / 🌙</button>
 <div id="authArea" style="display:flex;align-items:center;gap:8px">

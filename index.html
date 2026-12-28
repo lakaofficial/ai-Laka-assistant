@@ -38,7 +38,7 @@ const googleProvider = new firebase.auth.GoogleAuthProvider();
 }
 body.light {
   --bg:#f3f5fb; --panel:#ffffff; --card:#edf0f8;
-  --text:#171b2b; --muted:#667085;' --accent:#6652ed;
+  --text:#171b2b; --muted:#667085; --accent:#6652ed;
   --border:#dce1ed;
 }
 *{box-sizing:border-box}
@@ -54,7 +54,8 @@ button{cursor:pointer}
   border-right:1px solid var(--border);
   display:flex;flex-direction:column;gap:14px;
 }
-.brand{font-size:23px;font-weight:bold;color:var(--accent);padding:8px}
+.brand{font-size:23px;font-weight:bold;color:var(--accent);padding:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.king-name{color:#f5c542;font-weight:800;font-size:15px;white-space:nowrap;text-shadow:0 0 8px rgba(245,197,66,.35)}
 .navbtn,.newchat{
   width:100%;padding:13px;border:1px solid var(--border);
   border-radius:12px;background:var(--card);color:var(--text);
@@ -94,7 +95,8 @@ button{cursor:pointer}
   background:var(--card);color:var(--text);
   border:1px solid var(--border);padding:9px 13px;border-radius:10px;
 }
-.mobile-brand{display:none;font-weight:bold;color:var(--accent)}
+.mobile-brand{display:none;font-weight:bold;color:var(--accent);align-items:center;gap:6px;flex-wrap:wrap}
+.mobile-brand .king-name{font-size:12px}
 .view{display:none;flex:1;min-height:0}
 .view.active{display:flex;flex-direction:column}
 .chat-area{
@@ -224,7 +226,7 @@ if ("serviceWorker" in navigator) {
 <body>
 <div class="app">
   <aside class="sidebar">
-    <div class="brand">✦ LAKA AI</div>
+    <div class="brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span></div>
     <button class="newchat" onclick="newChat()">＋ নতুন চ্যাট</button>
     <button class="navbtn active" id="chatNav" onclick="showView('chat')">💬 AI Chat</button>
     <button class="navbtn" id="studioNav" onclick="showView('studio')">🎨 AI Image Studio</button>
@@ -234,7 +236,7 @@ if ("serviceWorker" in navigator) {
 
   <main class="main">
     <header class="topbar">
-      <span class="mobile-brand">✦ LAKA AI</span>
+      <span class="mobile-brand">✦ LAKA AI <span class="king-name">👑 FF KING RAJ</span></span>
       <span id="pageTitle">AI Assistant</span>
       <button onclick="toggleTheme()">☀️ / 🌙</button>
 <div id="authArea" style="display:flex;align-items:center;gap:8px">
